@@ -174,7 +174,11 @@ This project demonstrates:
 
 **Syed Hussain Abdul Hakeem**
 
-AI Engineer
+LinkedIn:
+[https://www.linkedin.com/in/syed-hussain-abdul-hakeem](https://www.linkedin.com/in/syed-hussain-abdul-hakeem)
+
+GitHub:
+[https://github.com/SyedHussain23](https://github.com/SyedHussain23)
  
 Passionate about building real-world AI systems and scalable applications  
 
